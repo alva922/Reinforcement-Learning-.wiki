@@ -1,6 +1,6 @@
 Welcome to the Reinforcement-Learning- wiki!
 
-<img width="800" height="700" alt="reinforcement learning" src="https://github.com/user-attachments/assets/3b71bef3-6e2b-461e-8b68-789899c8f7a0" />
+<img width="800" height="600" alt="reinforcement learning" src="https://github.com/user-attachments/assets/3b71bef3-6e2b-461e-8b68-789899c8f7a0" />
 
 # References
 
