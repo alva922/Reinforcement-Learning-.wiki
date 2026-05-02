@@ -4,7 +4,10 @@ Welcome to the Reinforcement-Learning- wiki!
 
 # References
 
+https://medium.com/data-science/reinforcement-learning-introduction-and-main-concepts-48ea997c850c
+
 https://medium.com/@danjsaund/book-review-reinforcement-learning-an-introduction-7d08cf15d263
 
+https://sgino209.medium.com/deep-reinforcement-learning-for-automated-stock-trading-c661299ebe0f
 
 
